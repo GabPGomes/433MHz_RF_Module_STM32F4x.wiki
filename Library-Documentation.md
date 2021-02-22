@@ -3,4 +3,4 @@ This library contains two files: "RFModSTM32f4x.c" and "RFModSTM32f4x.h". It is 
 
 # Functions and variables
 ## User variables
-##### teste
+##### - teste
