@@ -44,7 +44,10 @@ uint16_t rxBom()
 ```
 uint16_t txBom()
 ```
-# Internal Variables
+```
+void TimerRotinaInterrupcao()
+```
+## Internal Variables
 ```
 voltatile bool _rxBufCheio
 ```
@@ -105,35 +108,35 @@ uint16_t _rxBom
 ```
 uint16_t _rxRuim
 ```
+```
+static uint8_t simbolos[16]
+```
 
-# Internal Functions
+## Internal Functions
 ```
-10
-```
-```
-9
+void poeModoTx()
 ```
 ```
-8
+void poeModoRx()
 ```
 ```
-7
+void poeModoParado()
 ```
 ```
-6
+uint8_t simbolo_para_nibble(uint8_t simbolo)
 ```
 ```
-5
+void validaRxBuf()
 ```
 ```
-4
+void TimerRecb()
 ```
 ```
-3
+void TimerEnvia()
 ```
 ```
-2
+bool esperaEnvio()
 ```
 ```
-1
+uint16_t atualiza_crc_xmodem(uint16_t crc, uint8_t data)
 ```
