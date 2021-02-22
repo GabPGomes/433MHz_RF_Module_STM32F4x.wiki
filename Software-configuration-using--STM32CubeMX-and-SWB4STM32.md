@@ -13,4 +13,13 @@ Go to "Pinout and Configuration" -> "Timers" in the "Categories" bar at the left
 ![TIM1Config1](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/Cube_TIM1_Config1.jpg)
 
 At the bottom, in the "configuration" section, click "Parameter Settings" and put "Prescaler" as 0 and "Counter Period" as 999. This will give us 16MHz /(999+1) = 16kHz.
-![TIM1Config2](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/Cube_TIM1_Config2.jpg)  
+![TIM1Config2](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/Cube_TIM1_Config2.jpg)
+
+Still in the "configuration" section, click "NVIC Settings" and enable "TIM1 update interrupt and TIM10 global interrupt".
+![TIM1Config3](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/Cube_TIM1_Config3.jpg)
+
+Now we'll choose the GPIO pins to be Tx_RF and Rx_RF of our application. The choice is arbitrary so I'll follow the example: Tx_RF = PC9 and Rx_RF = PC8. Still in the "Pinout and Configuration" subwindow, go to "pinout view". You may need to click the grey bars to make it appear. Select PC8 pin and PC9 pin and choose their type as "GPIO_Input" and "GPIO_Output", respectively.
+
+
+Go to "System Core" -> "GPIO" in the same "Categories" side bar.  Tx_RF pin is an open-drain output pin, with no pull-up no pull-down.
+ 
