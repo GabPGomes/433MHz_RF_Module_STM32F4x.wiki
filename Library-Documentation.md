@@ -145,19 +145,26 @@ sets '_modo' to 'ModoParado' and stops both the receiver and transmitter.
 ```
 ```
 uint8_t simbolo_para_nibble(uint8_t simbolo)
+converts a 6-bit symbol to a nibble
 ```
 ```
 void validaRxBuf()
+use a modified xmodem CRC to validate the received message.
 ```
 ```
 void TimerRecb()
+handles the hardware and implements a software PLL to receive packet bits. 
 ```
 ```
 void TimerEnvia()
+handles the hardware and sends the packet bits.
 ```
 ```
 bool esperaEnvio()
+halt the MCU while a message is still being transmitted.
 ```
 ```
 uint16_t atualiza_crc_xmodem(uint16_t crc, uint8_t data)
+"appends" the 'data' byte to the in-formation packet and
+calculates the new polynomial remainder.
 ```
