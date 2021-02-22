@@ -15,12 +15,19 @@ Image credits to [Eletrogate](https://blog.eletrogate.com/guia-basico-dos-modulo
 
 Transmitter(Transmissor):
 1. Data
-2. Vcc
+2. Vcc = 5V
 3. Gnd
 
 Receiver(Receptor):
-1. Vcc
+1. Vcc = 5V
 2. Data
 3. Data - connected to pin 2
-4. GND  
+4. GND
+
+Then, a 10 kOhm pull-up resistor to the Tx_RF (output) pin:
+![Tx_RF_PullUp](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/Resistor%20pull-up.jpg)
+
+On the receiver side just connect the corresponding pins.
+
+The setup is ready. 
 
