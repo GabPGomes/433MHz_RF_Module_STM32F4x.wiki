@@ -17,7 +17,7 @@ Used for the memcpy(void* restrict to, const void* restrict from, size_t size) a
 ```
 main.h
 ```
-Used for correct GPIO pin atributions.
+Used for correct GPIO pin atributions. The current SW4STM32 project's "main.h" must be used.
 # Functions and variables
 ## User variables
 The user shouldn't access any library variable directly.
