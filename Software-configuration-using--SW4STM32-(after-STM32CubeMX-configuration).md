@@ -9,6 +9,7 @@ Now, open the "srm32f4xx_it.c" file, and go to the function "TIM1_UP_TIM10_IRQHa
 ![SW4STM32Interrupt](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/SW4SMT32Interrupt.jpg)
 
 Finally, we call the functions to initiate the Timer1 and the RF code. Remember to call them after the other "init" functions.
+
 ![SW4STM32Inits](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/SW4STM32Inits.jpg)
 
 The API is now ready to use. Try the [examples]link) and use the [library documentation]link) for help. Hope you enjoy it! 
