@@ -3,7 +3,7 @@ This library contains two files: "RFModSTM32f4x.c" and "RFModSTM32f4x.h". It is 
 
 # SW4STM32 built-in libraries needed for the use of the API
 ```
-** stdint.h **
+**stdint.h**
 used for uintX_t variables.
 ```
 
