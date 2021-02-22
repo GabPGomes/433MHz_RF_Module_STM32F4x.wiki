@@ -21,7 +21,15 @@ Still in the "configuration" section, click "NVIC Settings" and enable "TIM1 upd
 Now we'll choose the GPIO pins to be Tx_RF and Rx_RF of our application. The choice is arbitrary so I'll follow the example: Tx_RF = PC9 and Rx_RF = PC8. Still in the "Pinout and Configuration" subwindow, go to "pinout view". You may need to click the grey bars to make it appear. Select PC8 pin and PC9 pin and choose their type as "GPIO_Input" and "GPIO_Output", respectively.
 ![GPIOConfig1](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/GPIO_Config1.jpg)
 
-Go to "System Core" -> "GPIO" in the same "Categories" side bar.  Tx_RF pin is an open-drain output pin, with no pull-up no pull-down.
+Go to "System Core" -> "GPIO" in the same "Categories" side bar.  Tx_RF pin is an open-drain output pin, with no pull-up no pull-down. Rx_RF is an input pin, with no pull-up no pull-down. It's necessary to give the pins the right labels so the code can use them.
+![GPIOConfig2](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/GPIO_Config2.jpg)
 
-Rx_RF is an input pin, with no pull-up no pull-down.
+Check the USART2 configurations so we can use it in RealTerm, there is no need to change them.
+![USARTConfig](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/USART_Config.jpg)
+
+Finally, go to "Project Manager" subwindow, choose your project name and "SW4STM32" as IDE. Click "GENERATE CODE".
+![CubeGENERATECODE](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/CubeGenerateCode.jpg)
+
+We're done with Cube now. Next step is to configure the code in [SW4STM32](link).
+
  
