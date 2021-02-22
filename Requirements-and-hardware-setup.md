@@ -10,6 +10,5 @@
 - [RealTerm](https://realterm.sourceforge.io/) for use of the UART terminal. You can download it from [sourceforge](https://sourceforge.net/projects/realterm/) too.
 # Hardware setup
 First, the RF module pinout:
-
-
+![RF Module pinout](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/RFModpinout.jpg)
 
