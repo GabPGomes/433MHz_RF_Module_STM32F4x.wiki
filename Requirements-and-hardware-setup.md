@@ -27,7 +27,10 @@ Receiver(Receptor):
 Then, a 10 kOhm pull-up resistor to the Tx_RF (MCU output) pin:
 ![Tx_RF_PullUp](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/Resistor%20pull-up.jpg)
 
-On the receiver side just connect the corresponding pins.
+On the receiver side just connect the corresponding pins:
+- Vcc to 5V;
+- one of the Data pins to the MCU input, Rx_RF;
+- GND to MCU's GND
 
 The setup is ready. 
 
