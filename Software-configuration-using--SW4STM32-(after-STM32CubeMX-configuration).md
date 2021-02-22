@@ -12,4 +12,4 @@ Finally, we call the functions to initiate the Timer1 and the RF code. Remember 
 
 ![SW4STM32Inits](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/SW4STM32Inits.jpg)
 
-The API is now ready to use. Try the [examples]link) and use the [library documentation]link) for help. Hope you enjoy it! 
+The API is almost ready to use. Now let's [configure the Realterm]link) so we can interact with the messages. 
