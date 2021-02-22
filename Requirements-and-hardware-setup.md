@@ -32,5 +32,5 @@ On the receiver side just connect the corresponding pins:
 - one of the Data pins to the MCU input, Rx_RF;
 - GND to MCU's GND
 
-The setup is ready. 
+The setup is ready. Next step is [software configuration using STM32CubeMX](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/wiki/Software-configuration-using--STM32CubeMX-(before-SW4STM32-configuration)).
 
