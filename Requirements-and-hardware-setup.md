@@ -11,4 +11,16 @@
 # Hardware setup
 First, the RF module pinout:
 ![RF Module pinout](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/RFModpinout.jpg)
+Image credits to [Eletrogate](https://blog.eletrogate.com/guia-basico-dos-modulos-tx-rx-rf-433mhz/).
+
+Transmitter(Transmissor):
+1. Data
+2. Vcc
+3. Gnd
+
+Receiver(Receptor):
+1. Vcc
+2. Data
+3. Data - connected to pin 2
+4. GND  
 
