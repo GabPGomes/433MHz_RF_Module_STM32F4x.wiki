@@ -9,6 +9,7 @@
 - [System Workbench for STM32](https://www.st.com/en/development-tools/sw4stm32.html);
 - [RealTerm](https://realterm.sourceforge.io/) for use of the UART terminal. You can download it from [sourceforge](https://sourceforge.net/projects/realterm/) too.
 # Hardware setup
+First, the RF module pinout:
 
 
 
