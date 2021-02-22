@@ -14,7 +14,8 @@ used for bool type variables.
 
 ```
 string.h
-used for the memcpy(void* restrict to, const void* restrict from, size_t size) and strlen(char *) functions.
+used for the memcpy(void* restrict to, const void* restrict from, size_t size) 
+and strlen(char *) functions.
 ```
 
 ```
