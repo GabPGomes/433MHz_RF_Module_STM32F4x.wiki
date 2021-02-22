@@ -19,7 +19,9 @@ Still in the "configuration" section, click "NVIC Settings" and enable "TIM1 upd
 ![TIM1Config3](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/Cube_TIM1_Config3.jpg)
 
 Now we'll choose the GPIO pins to be Tx_RF and Rx_RF of our application. The choice is arbitrary so I'll follow the example: Tx_RF = PC9 and Rx_RF = PC8. Still in the "Pinout and Configuration" subwindow, go to "pinout view". You may need to click the grey bars to make it appear. Select PC8 pin and PC9 pin and choose their type as "GPIO_Input" and "GPIO_Output", respectively.
-
+![GPIOConfig1](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/GPIO_Config1.jpg)
 
 Go to "System Core" -> "GPIO" in the same "Categories" side bar.  Tx_RF pin is an open-drain output pin, with no pull-up no pull-down.
+
+Rx_RF is an input pin, with no pull-up no pull-down.
  
