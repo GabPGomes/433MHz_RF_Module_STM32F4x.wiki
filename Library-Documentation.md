@@ -3,23 +3,23 @@ This library contains two files: "RFModSTM32f4x.c" and "RFModSTM32f4x.h". It is 
 
 # SW4STM32 built-in libraries needed for the use of the API
 ```
-**stdint.h**
+stdint.h
 used for uintX_t variables.
 ```
 
 ```
-**stdbool.h**
+stdbool.h
 used for bool type variables.
 ```
 
 ```
-**string.h**
+string.h
 used for the memcpy(void* restrict to, const void* restrict from, size_t size) 
 and strlen(char *) functions.
 ```
 
 ```
-**main.h**
+main.h
 used for correct GPIO pin atributions. The current SW4STM32 project's "main.h" must be used.
 ```
 
@@ -30,6 +30,8 @@ The user shouldn't access any library variable directly.
 ## User Functions
 ```
 bool Inicia_Mod_RF()
+Writes the preamble in the send buffer and sets _mode as "ModoParado".
+Call this to initiate the API. Always return 'true'.
 ```
 ```
 bool disponivel()
