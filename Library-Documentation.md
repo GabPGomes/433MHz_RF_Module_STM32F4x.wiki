@@ -35,24 +35,34 @@ Call this to initiate the API. Always return 'true'.
 ```
 ```
 bool disponivel()
+checks if the receive buffer has a valid packet. Returns 'true' if the
+packet is valid and 'false' otherwise.
 ```
 ```
 bool recb(uint8_t* buf, uint8_t* len)
+receives the packet and writes it in 'buf'.
+The 'len' parameter should be your buffer's size.
 ```
 ```
 bool envia(const uint8_t* data, uint8_t len)
+sends the packet in 'data'. The number of bytes wanted to send is 'len'.
 ```
 ```
 uint16_t rxRuim()
+returns the number of bad messages received (eg error found using CRC).
 ```
 ```
 uint16_t rxBom()
+returns the number of successfully received messages. Note that it counts 
+the messages that arrived in the buffer, not the ones when 'recb' is called. 
 ```
 ```
 uint16_t txBom()
+returns the number of successfully sent messages.
 ```
 ```
 void TimerRotinaInterrupcao()
+internal use funtion. Put this in your timer interrupt routine.
 ```
 ## Internal Variables
 ```
@@ -117,17 +127,21 @@ uint16_t _rxRuim
 ```
 ```
 static uint8_t simbolos[16]
+converts a nibble to a 6-bit symbol.
 ```
 
 ## Internal Functions
 ```
 void poeModoTx()
+sets '_modo' to 'ModoTx' and starts message sending.
 ```
 ```
 void poeModoRx()
+sets '_modo' to 'ModoRx' and starts message receiving.
 ```
 ```
 void poeModoParado()
+sets '_modo' to 'ModoParado' and stops both the receiver and transmitter.
 ```
 ```
 uint8_t simbolo_para_nibble(uint8_t simbolo)
