@@ -1,8 +1,139 @@
 # Description
 This library contains two files: "RFModSTM32f4x.c" and "RFModSTM32f4x.h". It is used to send and receive packets of data without w address nor acknowledgement from the receiver. The messages are sent with a training preamble, size of message and error detection using CRC. The packet is 4 to 6 bit encoded for good DC balance (needed for the hardware).
 
+# SW4STM32 built-in libraries needed for the use of the API
+```
+stdint.h
+```
+Used for uintX_t variables.
+```
+stdbool.h
+```
+Used for bool type variables.
+```
+string.h
+```
+Used for the memcpy(void* restrict to, const void* restrict from, size_t size) and strlen(char *) functions.
+```
+main.h
+```
+Used for correct GPIO pin atributions.
 # Functions and variables
 ## User variables
+The user shouldn't access any library variable directly.
+
+## User Functions
 ```
-teste
+bool Inicia_Mod_RF()
+```
+```
+bool disponivel()
+```
+```
+bool recb(uint8_t* buf, uint8_t* len)
+```
+```
+bool envia(const uint8_t* data, uint8_t len)
+```
+```
+uint16_t rxRuim()
+```
+```
+uint16_t rxBom()
+```
+```
+uint16_t txBom()
+```
+# Internal Variables
+```
+voltatile bool _rxBufCheio
+```
+```
+voltatile bool _rxBufValido
+```
+```
+voltatile bool _rxUltAmostra
+```
+```
+voltatile uint8_t _rxIntegrador
+```
+```
+voltatile uint8_t _rxRampa
+```
+```
+voltatile uint8_t _rxAtivo
+```
+```
+voltatile uint16_t _rxBits
+```
+```
+voltatile uint8_t _rxBitCount
+```
+```
+voltatile uint8_t _rxBuf[TAM_MAX_PACOTE]
+```
+```
+voltatile uint8_t _rxCount
+```
+```
+voltatile uint8_t _rxBufTam
+```
+```
+uint8_t _txIndex
+```
+```
+uint8_t _txBit
+```
+```
+uint8_t _txAmostra
+```
+```
+uint8_t _txBuf[(TAM_MAX_PACOTE * 2) + TAM_PREAMBULO]
+```
+```
+uint8_t _txBufTam
+```
+```
+typedef enum {ModoParado, ModoTx, ModoRx} Modo;
+```
+```
+uint16_t _txBom
+```
+```
+uint16_t _rxBom
+```
+```
+uint16_t _rxRuim
+```
+
+# Internal Functions
+```
+10
+```
+```
+9
+```
+```
+8
+```
+```
+7
+```
+```
+6
+```
+```
+5
+```
+```
+4
+```
+```
+3
+```
+```
+2
+```
+```
+1
 ```
