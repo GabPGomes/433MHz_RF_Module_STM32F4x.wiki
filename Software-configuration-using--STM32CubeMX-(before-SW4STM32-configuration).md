@@ -30,6 +30,6 @@ Check the USART2 configurations so we can use it in RealTerm, there is no need t
 Finally, go to "Project Manager" subwindow, choose your project name and "SW4STM32" as IDE. Click "GENERATE CODE".
 ![CubeGENERATECODE](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/CubeGenerateCode.jpg)
 
-We're done with Cube now. Next step is to configure the code in [SW4STM32](link).
+We're done with Cube now. Next step is to [configure the code in SW4STM32](link).
 
  
