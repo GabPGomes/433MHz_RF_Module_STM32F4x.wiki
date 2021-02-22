@@ -3,21 +3,21 @@ This library contains two files: "RFModSTM32f4x.c" and "RFModSTM32f4x.h". It is 
 
 # SW4STM32 built-in libraries needed for the use of the API
 ```
-stdint.h
+stdint.h: used for uintX_t variables.
 ```
-Used for uintX_t variables.
+
 ```
-stdbool.h
+stdbool.h: used for bool type variables.
 ```
-Used for bool type variables.
+
 ```
-string.h
+string.h: used for the memcpy(void* restrict to, const void* restrict from, size_t size) and strlen(char *) functions.
 ```
-Used for the memcpy(void* restrict to, const void* restrict from, size_t size) and strlen(char *) functions.
+
 ```
-main.h
+main.h: used for correct GPIO pin atributions. The current SW4STM32 project's "main.h" must be used.
 ```
-Used for correct GPIO pin atributions. The current SW4STM32 project's "main.h" must be used.
+
 # Functions and variables
 ## User variables
 The user shouldn't access any library variable directly.
