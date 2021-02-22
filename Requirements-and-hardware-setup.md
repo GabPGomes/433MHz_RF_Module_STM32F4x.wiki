@@ -4,5 +4,9 @@
 - another microcontroller to be the end of the line. I personally used an [Arduino nano](https://store.arduino.cc/usa/arduino-nano) with an adapted code;
 - the [433MHz radio frequency module](https://www.filipeflop.com/produto/modulo-rf-transmissor-receptor-433mhz-am/);
 - wires and pull-up resistor for connections.
+## Software
+- [STM32CubeMX] (https://www.st.com/en/development-tools/stm32cubemx.html);
+- [System Workbench for STM32](https://www.st.com/en/development-tools/sw4stm32.html);
+- [RealTerm](https://realterm.sourceforge.io/) for use of the UART terminal. You can download it from [sourceforge](https://sourceforge.net/projects/realterm/) too.
 
 
