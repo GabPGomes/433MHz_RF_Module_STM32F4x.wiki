@@ -7,7 +7,7 @@
 ## Software
 - [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html);
 - [System Workbench for STM32](https://www.st.com/en/development-tools/sw4stm32.html);
-- [RealTerm](https://realterm.sourceforge.io/) for use of the UART terminal. You can download it from [sourceforge](https://sourceforge.net/projects/realterm/) too.
+- [RealTerm](https://realterm.sourceforge.io/) for use of the UART terminal. You can download it from [sourceforge](https://sourceforge.net/projects/realterm/) too. Only on Windows.
 # Hardware setup
 First, the RF module pinout:
 ![RF Module pinout](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/RFModpinout.jpg)
